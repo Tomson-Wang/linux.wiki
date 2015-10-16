@@ -1,0 +1,1 @@
+virtualbox下centos6.5的安装预配置
