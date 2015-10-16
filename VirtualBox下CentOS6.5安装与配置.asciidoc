@@ -5,9 +5,13 @@
 ### 3.安装CentOS
 ### 4.在安装过程中配置网络，将网络打开。
 ### 5.检查网络配置
-^ifconfig^
+.sh
+[source,shell]
+----
+ifconfig
+----
 ### 6.更新yum
-安装wget`br/`
+安装wget`
 yum install -y wget
 更新网易yum源
 cd /etc/yum.repos.d/
